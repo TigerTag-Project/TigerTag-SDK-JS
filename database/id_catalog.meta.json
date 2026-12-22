@@ -1,9 +1,9 @@
 {
   "url": "https://raw.githubusercontent.com/TigerTag-Project/TigerTag-RFID-Guide/refs/heads/main/database/id_catalog.json",
-  "count": 31810,
-  "fetchedAt": "2026-12-21T10:03:09.442Z",
-  "etag": "W/\"2f3a37676c34d9d418c18f4c5c3b1b8d079bf912f5d501ad6b4f24a32f5185c7\"",
+  "count": 32443,
+  "fetchedAt": "2026-12-22T09:49:06.044Z",
+  "etag": "W/\"38002b4e356c5dc947ffb7e6e2eb332bb87dfb6640b04a143388fcf71c95c912\"",
   "lastModified": null,
-  "bytes": 40365557,
-  "sha256": "cc448cfae2ae134b280454e287377c2d5d357cb27d0ce58a81b9377b12c4cb7f"
+  "bytes": 41161340,
+  "sha256": "7ed02c5ab28c2c8126e5a3ca05387421ec6607180d93d5d1ffae72f523760b68"
 }
